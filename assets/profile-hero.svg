@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="234" viewBox="0 0 920 234" role="img" aria-labelledby="hero-title hero-description">
+  <title id="hero-title">Md Sahimuzzaman — AI Engineer</title>
+  <desc id="hero-description">A restrained engineering-inspired banner with a connected node diagram and a subtle animated signal.</desc>
+  <style>
+    .signal {stroke-dasharray: 12 166; stroke-dashoffset: 0; animation: travel 6s linear infinite;}
+    .pulse {animation: breathe 6s ease-in-out infinite;}
+    @keyframes travel {to {stroke-dashoffset:-178;}}
+    @keyframes breathe {0%, 100% {opacity:.45} 50% {opacity:.9}}
+    @media (prefers-reduced-motion: reduce) {.signal,.pulse {animation:none;}}
+  </style>
+  <defs>
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".75" fill="#7caaa5" opacity=".2"/>
+    </pattern>
+    <clipPath id="card-clip"><rect x="1" y="1" width="918" height="232" rx="17"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="918" height="232" rx="17" fill="#101e2b" stroke="#344956" stroke-width="1.2"/>
+  <g clip-path="url(#card-clip)">
+    <path d="M610 0H920V234H610Z" fill="url(#dot-grid)" />
+    <path d="M610 0V234" stroke="#38505b" stroke-opacity=".5"/>
+    <path d="M0 220H920" stroke="#263d49" stroke-opacity=".85"/>
+    <path d="M40 220H227" stroke="#86d9c2" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+    <g transform="translate(40 33)">
+      <rect width="7" height="7" y="-6" rx="2" fill="#86d9c2"/>
+      <text x="17" y="1" fill="#93b7ba" font-size="13" letter-spacing="2" font-weight="600">ENGINEERING / INTELLIGENT SYSTEMS</text>
+    </g>
+    <text x="39" y="107" fill="#eef5f6" font-size="47" font-weight="700" letter-spacing="-1.5">Md Sahimuzzaman</text>
+    <text x="42" y="145" fill="#86d9c2" font-size="19" font-weight="600" letter-spacing=".9">AI ENGINEER</text>
+    <text x="179" y="145" fill="#66828a" font-size="17" font-weight="400"> / </text>
+    <text x="199" y="145" fill="#a5bdc2" font-size="19" font-weight="500">Backend &amp; full-stack</text>
+    <text x="42" y="181" fill="#c0d2d7" font-size="18" letter-spacing=".05">From retrieval to real products.</text>
+  </g>
+  <!-- Original abstract architecture: source, reasoning, outcome. -->
+  <g transform="translate(626 4)" fill="none">
+    <path d="M39 66H78Q94 66 94 82V111Q94 127 110 127H160
+             M39 178H78Q94 178 94 162V143Q94 127 110 127H160
+             M160 127H221" stroke="#527078" stroke-width="1.5" stroke-linecap="round"/>
+    <path class="signal" d="M39 66H78Q94 66 94 82V111Q94 127 110 127H221"
+          stroke="#86d9c2" stroke-width="2.5" stroke-linecap="round"/>
+    <g transform="translate(22 50)">
+      <rect width="34" height="34" rx="9" fill="#182d3a" stroke="#63848a"/>
+      <path d="M10 10h14M10 17h14M10 24h9" stroke="#a2c8c4" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(22 162)">
+      <rect width="34" height="34" rx="9" fill="#182d3a" stroke="#63848a"/>
+      <path d="M10 12l-5 5 5 5m14-10 5 5-5 5m-8 2 3-14" stroke="#a2c8c4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(123 104)">
+      <rect width="46" height="46" rx="13" fill="#1c3741" stroke="#86d9c2" stroke-width="1.5"/>
+      <circle class="pulse" cx="23" cy="23" r="13" fill="none" stroke="#86d9c2" stroke-width="1" opacity=".45"/>
+      <path d="M23 15l-7 8 7 8 7-8-7-8Z" fill="#86d9c2" stroke="#d5f7ec" stroke-width=".5"/>
+    </g>
+    <g transform="translate(208 108)">
+      <rect width="37" height="37" rx="11" fill="#25454b" stroke="#86d9c2" stroke-width="1.4"/>
+      <path d="m11 19 5 5 10-12" stroke="#d5f7ec" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g stroke="#7b9ea1" stroke-width="1" stroke-linecap="round" opacity=".7">
+      <path d="M18 32v8M14 36h8M242 171v8M238 175h8"/>
+      <path d="M147 62h17m-8-8v16" opacity=".55"/>
+    </g>
+    <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" letter-spacing=".9" fill="#94b5b8">
+      <text x="16" y="17">INPUT</text>
+      <text x="128" y="91">REASON</text>
+      <text x="209" y="161">OUTPUT</text>
+    </g>
+  </g>
+</svg>

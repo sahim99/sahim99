@@ -25,8 +25,8 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sahim99/rag-based-docops"><img src="./assets/docops-card.png" alt="DocOps — Document intelligence" width="100%" /></a>
-      <p>Document Q&amp;A evolving into a cited RAG workspace. Next.js upgrade in development.</p>
-      <a href="https://github.com/sahim99/rag-based-docops"><strong>Source code ↗</strong></a> · <em>In development</em>
+      <p>Document intelligence with cited RAG answers, multi-document reconciliation and downloadable action reports.</p>
+      <a href="https://github.com/sahim99/rag-based-docops"><strong>Source code ↗</strong></a> · <a href="https://rag-based-docops.vercel.app/">Live demo ↗</a>
     </td>
   </tr>
   <tr>

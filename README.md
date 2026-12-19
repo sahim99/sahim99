@@ -21,7 +21,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/sahim99/dual-llm-news-validator"><img src="./assets/news-validator-card.png" alt="Dual-LLM News Validator — Article analysis and cross-validation" width="100%" /></a>
       <p>Dual-LLM article analysis, independent output validation and rate-limit-aware orchestration.</p>
-      <a href="https://github.com/sahim99/dual-llm-news-validator"><strong>Source code ↗</strong></a>
+      <a href="https://github.com/sahim99/dual-llm-news-validator"><strong>Source code ↗</strong></a> · <a href="https://dual-llm-news-validator.vercel.app/">Live demo ↗</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sahim99/rag-based-docops"><img src="./assets/docops-card.png" alt="DocOps — Document intelligence" width="100%" /></a>

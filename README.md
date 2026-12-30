@@ -10,7 +10,7 @@
 
 **What I build:** Agentic workflows · RAG systems · APIs · Full-stack products
 
-[Portfolio ↗](https://sahim99.github.io/Portfolio/) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/md-sahimuzzaman-7976902b6/) &nbsp;·&nbsp; [Email ↗](mailto:m.sahimuzzaman@gmail.com)
+[Portfolio ↗](https://sahim-portfolio-vgpu-preview.vercel.app/) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/md-sahimuzzaman-7976902b6/) &nbsp;·&nbsp; [Email ↗](mailto:m.sahimuzzaman@gmail.com)
 
 ---
 
